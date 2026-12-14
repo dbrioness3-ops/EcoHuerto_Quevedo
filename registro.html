@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Registro - EcoHuerto Quevedo</title>
+</head>
+<body>
+	<header>
+		<img src="img/logo.png" alt="Logotipo de EcoHuerto Quevedo" width="120">
+		<h1>EcoHuerto Quevedo</h1>
+		<nav>
+			<ul>
+				<li><a href="index.html">Inicio</a></li>
+				<li><a href="productos.html">Productos</a></li>
+				<li><a href="contacto.html">Contacto</a></li>
+				<li><a href="registro.html">Registro</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<main>
+		<h2>Registro de Clientes</h2>
+		<p>Completa el siguiente formulario para recibir ofertas y consejos de jardinería.</p>
+
+		<form action="#" method="post">
+			<fieldset>
+				<legend>Datos Personales</legend>
+
+				<p>
+					<label for="nombres">Nombres:</label><br>
+					<input type="text" id="nombres" name="nombres" required minlength="2" maxlength="50">
+				</p>
+
+				<p>
+					<label for="apellidos">Apellidos:</label><br>
+					<input type="text" id="apellidos" name="apellidos" required minlength="2" maxlength="50">
+				</p>
+
+				<p>
+					<label for="correo">Correo electrónico:</label><br>
+					<input type="email" id="correo" name="correo" required>
+				</p>
+
+				<p>
+					<label for="edad">Edad:</label><br>
+					<input type="number" id="edad" name="edad" min="18" max="100" required>
+				</p>
+
+				<p>
+					<label for="telefono">Teléfono:</label><br>
+					<input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" placeholder="0991234567" required>
+				</p>
+
+				<p>
+					<label for="contrasena">Contraseña:</label><br>
+					<input type="password" id="contrasena" name="contrasena" minlength="8" required>
+				</p>
+
+				<p>
+					<label for="fecha_nacimiento">Fecha de nacimiento:</label><br>
+					<input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+				</p>
+
+				<p>
+					<label for="categoria">Categoría de interés:</label><br>
+					<select id="categoria" name="categoria" required>
+						<option value="">-- Seleccione una opción --</option>
+						<option value="semillas">Semillas</option>
+						<option value="cultivo">Cultivo</option>
+						<option value="herramientas">Herramientas</option>
+					</select>
+				</p>
+
+				<p>
+					<span>Género:</span><br>
+					<input type="radio" id="masculino" name="genero" value="masculino" required>
+					<label for="masculino">Masculino</label><br>
+					<input type="radio" id="femenino" name="genero" value="femenino">
+					<label for="femenino">Femenino</label><br>
+					<input type="radio" id="otro" name="genero" value="otro">
+					<label for="otro">Otro</label>
+				</p>
+
+				<p>
+					<label for="comentarios">Comentarios adicionales:</label><br>
+					<textarea id="comentarios" name="comentarios" rows="4" cols="40" maxlength="300"></textarea>
+				</p>
+
+				<p>
+					<input type="checkbox" id="terminos" name="terminos" required>
+					<label for="terminos">Acepto los términos y condiciones de EcoHuerto Quevedo</label>
+				</p>
+
+				<p>
+					<button type="submit">Registrar</button>
+					<button type="reset">Limpiar</button>
+				</p>
+			</fieldset>
+		</form>
+	</main>
+
+	<footer>
+		<hr>
+		<p>&copy; 2026 EcoHuerto Quevedo. Todos los derechos reservados.</p>
+	</footer>
+</body>
+</html>
